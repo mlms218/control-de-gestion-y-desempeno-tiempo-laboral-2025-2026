@@ -1,0 +1,68 @@
+{
+  "name": "Ejecutivo Editorial",
+  "dataColors": [
+    "#334155",
+    "#D97706",
+    "#C2410C",
+    "#4D7C0F",
+    "#475569",
+    "#A16207",
+    "#78716C",
+    "#92400E",
+    "#A8A29E",
+    "#94A3B8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "tableAccent": "#D97706",
+  "good": "#4D7C0F",
+  "neutral": "#D97706",
+  "bad": "#C2410C",
+  "minimum": "#FFFFFF",
+  "center": "#FCD9A8",
+  "maximum": "#D97706",
+  "null": "#E2E8F0",
+  "textClasses": {
+    "callout": {
+      "color": "#334155",
+      "fontFace": "Segoe UI"
+    },
+    "title": {
+      "color": "#1E293B",
+      "fontFace": "Segoe UI"
+    },
+    "header": {
+      "color": "#64748B",
+      "fontFace": "Segoe UI"
+    },
+    "label": {
+      "color": "#64748B",
+      "fontFace": "Segoe UI"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F1F5F9"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F1F5F9"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
